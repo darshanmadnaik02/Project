@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Emart - Multivendor E-Commerce Platform 🛒
 
 ![Tech Stack](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
@@ -54,3 +55,6 @@ mvn clean install
 cd ../frontend
 npm install
 # Configure .env with API endpoints
+=======
+# Project
+>>>>>>> ed44ea23a1aa2f2d29bb31c7cc338f7f4af8a49b
